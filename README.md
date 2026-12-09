@@ -65,6 +65,3 @@ python3 client.py 9000
 
 The database currently supports a fixed schema consisting of ID, username and email through a simplified SQL-like interface.
 
-## Technologies
-
-C, Python, B+ Trees, POSIX Threads, TCP/IP Sockets and Make.
