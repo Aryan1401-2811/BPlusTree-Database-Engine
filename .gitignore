@@ -1,0 +1,26 @@
+# Compiled files
+*.out
+*.o
+
+# Debugging symbols
+*.dSYM/
+
+# Database and transaction files
+*.db
+*.wal
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Backup archives
+*.zip
+
+# Benchmark results
+benchmark_results/
+
+# Editor settings
+.vscode/
